@@ -1,0 +1,9 @@
+{
+  "name": "quietmap",
+  "version": "1.0.0",
+  "description": "Live campus noise map to find the quietest study spot. Serverless on AWS (Lambda + DynamoDB).",
+  "type": "module",
+  "main": "index.mjs",
+  "license": "MIT",
+  "keywords": ["aws-lambda", "dynamodb", "serverless", "web-audio-api", "campus"]
+}
